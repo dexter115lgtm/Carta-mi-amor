@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amada Heidy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Indie+Flower&family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Pantalla de Bienvenida -->
+        <div id="welcome-screen" class="welcome-screen active">
+            <h1 class="welcome-title">Bienvenida ❤️</h1>
+            <p class="welcome-text">Escribe tu nombre completo para entrar:</p>
+            <form id="welcome-form">
+                <input type="text" id="nombreCompleto" placeholder="Heidy Sarai Amado Fernandez" required class="input-name">
+                <button type="submit" class="btn-enter">Entrar</button>
+            </form>
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <!-- Pantalla del Regalo -->
+        <div id="gift-screen" class="gift-screen">
+            <h1 class="gift-title">¡PARA MI LUNA! 🌙</h1>
+            <button id="open-button" class="btn-open mt-8">ABRIR</button>
+
+            <!-- Fotos -->
+            <div id="photos-section" class="photos-container">
+                <h3 class="photos-title">Nuestros momentos juntos</h3>
+                <div class="photo-gallery">
+                    <img src="assets/Foto 1.jpg" alt="Foto 1">
+                    <img src="assets/Foto 2.jpg" alt="Foto 2">
+                    <img src="assets/Foto 3.jpg" alt="Foto 3">
+                    <img src="assets/Foto 4.jpg" alt="Foto 4">
+                    <img src="assets/Foto 5.jpg" alt="Foto 5">
+                    <img src="assets/Foto 6.jpg" alt="Foto 6">
+                </div>
+            </div>
+
+            <!-- Música -->
+            <div id="music-section" class="music-container hidden">
+                <h3 class="music-title">Te amo mucho <span class="red-heart">❤</span></h3>
+                <audio id="audio-player" loop>
+                    <source src="assets/musica.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+
+            <!-- Carta -->
+            <div id="letter-section" class="letter-content hidden">
+                <div id="typed-text-container" style="white-space: pre-wrap;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

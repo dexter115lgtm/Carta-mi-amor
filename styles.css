@@ -1,0 +1,174 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fce4ec;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.welcome-screen, .gift-screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome-screen.active, .gift-screen.active {
+    display: flex;
+}
+
+.welcome-title {
+    color: #e91e63;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.welcome-text {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.input-name {
+    width: 80%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.btn-enter, .btn-open {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.btn-enter:hover, .btn-open:hover {
+    background-color: #d81b60;
+}
+
+.error-message {
+    color: #d32f2f;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.gift-title {
+    color: #e91e63;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.letter-content {
+    text-align: left;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #f06292;
+    border-radius: 10px;
+    background-color: #fff8e1;
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.bible-verse {
+    font-style: italic;
+    border-left: 3px solid #e91e63;
+    padding-left: 10px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.music-container, .photos-container {
+    margin-top: 40px;
+}
+
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.photo-gallery img {
+    width: 100%;
+    max-width: 200px;
+    border: 3px solid #f06292;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 600px) {
+    .container { padding: 20px; }
+    .welcome-title, .gift-title { font-size: 2em; }
+    .input-name { width: 90%; }
+    .photo-gallery img { max-width: 150px; }
+    .letter-content { font-size: 1.4rem; }
+    .bible-verse { font-size: 1.2rem; }
+}
+
+.floating-element {
+    position: absolute;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatUp 6s linear infinite;
+    font-size: 2em;
+    z-index: 20;
+}
+
+.heart { color: #e91e63; }
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+}
+
+.music-title {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #e91e63;
+}
+
+.red-heart { color: #d32f2f; }
+
+.photos-title {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #6a0dad;
+    margin-bottom: 20px;
+}
+
+
